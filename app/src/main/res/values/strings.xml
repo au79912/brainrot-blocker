@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Brainrot Blocker</string>
+    <string name="accessibility_service_label">Brainrot Blocker</string>
+    <string name="accessibility_service_description">Detects Instagram Reels and YouTube Shorts to block the video region.</string>
+
+    <string name="onboarding_title">Set Up Brainrot Blocker</string>
+    <string name="onboarding_subtitle">3 quick permissions needed</string>
+    <string name="step_notifications_title">Notifications</string>
+    <string name="step_notifications_desc">Shows a status notification while blocking is active.</string>
+    <string name="step_overlay_title">Display Over Other Apps</string>
+    <string name="step_overlay_desc">Required to draw the black overlay on top of Instagram and YouTube.</string>
+    <string name="step_accessibility_title">Accessibility Service</string>
+    <string name="step_accessibility_desc">Required to detect when you open Reels or Shorts so we know where to place the overlay.</string>
+    <string name="grant">Grant</string>
+    <string name="granted">Granted ✓</string>
+    <string name="get_started">Get Started</string>
+
+    <string name="settings_title">Brainrot Blocker</string>
+    <string name="master_toggle_label">Blocking enabled</string>
+    <string name="block_instagram_label">Block Instagram Reels</string>
+    <string name="block_youtube_label">Block YouTube Shorts</string>
+    <string name="permissions_incomplete">Some permissions are missing. Tap to fix.</string>
+    <string name="notification_title">Brainrot Blocker is active</string>
+    <string name="notification_text">Reels and Shorts are being blocked.</string>
+    <string name="video_blocked_label">Video blocked</string>
+</resources>
