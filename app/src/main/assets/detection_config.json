@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "instagram": {
+    "reels_context_ids": [
+      "com.instagram.android:id/clips_tab",
+      "com.instagram.android:id/clips_viewer_pager"
+    ],
+    "video_container_ids": [
+      "com.instagram.android:id/clips_viewer_video_container",
+      "com.instagram.android:id/reel_viewer_video_container",
+      "com.instagram.android:id/video_player_container",
+      "com.instagram.android:id/clips_video_container"
+    ],
+    "player_class_names": [
+      "androidx.media3.ui.PlayerView",
+      "com.google.android.exoplayer2.ui.StyledPlayerView",
+      "com.google.android.exoplayer2.ui.PlayerView"
+    ]
+  },
+  "youtube": {
+    "shorts_context_ids": [
+      "com.google.android.youtube:id/shorts_pivot_item",
+      "com.google.android.youtube:id/shorts_video_cell",
+      "com.google.android.youtube:id/reel_player_page"
+    ],
+    "video_container_ids": [
+      "com.google.android.youtube:id/shorts_video_cell",
+      "com.google.android.youtube:id/reel_player_page",
+      "com.google.android.youtube:id/shorts_container",
+      "com.google.android.youtube:id/player_view"
+    ],
+    "player_class_names": [
+      "androidx.media3.ui.PlayerView",
+      "com.google.android.exoplayer2.ui.StyledPlayerView",
+      "com.google.android.exoplayer2.ui.PlayerView"
+    ]
+  }
+}
